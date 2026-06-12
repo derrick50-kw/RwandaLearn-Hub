@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "links": {
+    "android": "https://example.com/rwandalearn-hub/android",
+    "ios": "https://example.com/rwandalearn-hub/ios",
+    "windows": "https://example.com/rwandalearn-hub/windows",
+    "macos": "https://example.com/rwandalearn-hub/macos",
+    "linux": "https://example.com/rwandalearn-hub/linux"
+  }
+}
+
